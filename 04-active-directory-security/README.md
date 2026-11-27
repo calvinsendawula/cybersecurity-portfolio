@@ -1,19 +1,44 @@
-# Active Directory security
+# Active Directory Security
 
-## Objective and scope
+This project examines the security of Windows enterprise identity infrastructure, including directory services, authentication, administrative permissions and relationships between domain resources.
 
-Review whether an isolated Windows domain assigns appropriate privileges and applies its intended policies. Use synthetic users and computers to review domain structure, administrative groups, delegated permissions and the policies applied to each organisational unit.
+It builds on the identity management environment established in the IAM project, shifting the focus from implementing security controls to assessing their effectiveness.
+
+The assessment considers how individual configuration weaknesses can affect the security of the wider enterprise environment.
+
+## Scope
+
+- Active Directory architecture
+- Domain users, computers and groups
+- LDAP and Kerberos authentication
+- Group Policy security
+- Service accounts
+- Administrative privileges
+- Directory permissions
+- Excessive access rights
+- Authentication misconfigurations
+- Enterprise identity hardening
+
+## Environment
+
+- Windows Server Active Directory
+- Windows domain clients
+- Kali Linux
+- Isolated enterprise laboratory network
 
 ## Tools
 
-Windows Server, Active Directory Domain Services and Group Policy Management. LDAP and Kerberos are in scope as directory and authentication protocols.
+- Active Directory administrative tools
+- Group Policy Management
+- PowerShell
+- Nmap
+- Wireshark
+- Metasploit Framework
 
-## Deliverables and documentation
+## Project documentation
 
-- `architecture.md` for the domain layout, organisational units and administrative roles.
-- `configuration-review.md` for access and policy checks, with sanitised evidence for each observed deviation.
-- `hardening.md` for proposed changes, their impact on users and the results of any verification.
+The project will document the domain architecture, authentication mechanisms, privilege assignments and relevant security configurations.
 
-## Status
+The assessment will examine how permissions are distributed across the environment and identify configurations that introduce unnecessary security exposure.
 
-Initial scope documented. Domain configuration and review evidence are pending.
+The final report will include validated findings, their implications for enterprise identity security and appropriate hardening recommendations.

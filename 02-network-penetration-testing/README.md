@@ -1,19 +1,40 @@
-# Network penetration testing
+# Network Penetration Testing
 
-## Objective and scope
+This project focuses on assessing the security of network infrastructure, identifying exposed services and determining the practical impact of security weaknesses.
 
-Assess the exposure of a small, isolated lab network. Compare observed services and configurations with the lab's intended inventory, then document the risks and appropriate remediation. The scope is limited to explicitly authorised lab systems and covers service exposure, traffic observations and configuration hygiene.
+The assessment uses an isolated laboratory network containing deliberately vulnerable systems. The environment provides a controlled setting for examining network configurations, service exposure, authentication weaknesses and vulnerability management.
+
+The objective is to produce an assessment that extends beyond automated vulnerability scanning by examining the validity, context and impact of individual findings.
+
+## Scope
+
+- Network discovery
+- Host and service enumeration
+- Network traffic analysis
+- Vulnerability identification
+- Service configuration assessment
+- Controlled vulnerability validation
+- Network access controls
+- Security hardening
+- Remediation and retesting
+
+## Environment
+
+- Kali Linux
+- Metasploitable
+- Isolated virtual network
 
 ## Tools
 
-Kali Linux is the workstation. Nmap supports asset and service inventory, Wireshark supports traffic analysis, and Tenable Nessus supports vulnerability assessment.
+- Nmap
+- Wireshark
+- Tenable Nessus
+- Metasploit Framework
 
-## Deliverables and documentation
+## Project documentation
 
-- `scope.md` for authorised systems, boundaries and a topology diagram.
-- `inventory.md` for observed assets and services.
-- `report.md` for supported findings, severity, remediation and verification after changes. Keep supporting evidence sanitised and link it from the report.
+The assessment will include a defined scope, network architecture, identified hosts and services, vulnerability findings and supporting evidence.
 
-## Status
+Findings will be evaluated according to their technical severity, practical impact and remediation requirements.
 
-Initial scope documented. Network observations and report findings are pending.
+The final report will include an executive summary, technical findings, recommended security improvements and retesting results where applicable.

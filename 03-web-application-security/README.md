@@ -1,19 +1,47 @@
-# Web application security
+# Web Application Security
 
-## Objective and scope
+This project examines security weaknesses in web applications and APIs, with particular attention to authentication, authorisation, input handling and application-level access controls.
 
-Assess whether a lab application enforces its intended access rules. Cover sign-in and sign-out, session expiry, role boundaries and responses to invalid input. Record the expected behaviour alongside each observation so the report can distinguish an application defect from a test assumption.
+My software engineering background provides useful context for understanding how these weaknesses arise during application development and how they can be addressed at the architectural and implementation levels.
+
+The assessment uses OWASP Juice Shop alongside dedicated PortSwigger laboratory environments.
+
+## Scope
+
+- Authentication and session management
+- Broken access controls
+- SQL injection
+- Cross-site scripting
+- Command injection
+- File upload security
+- API security
+- Input validation
+- Sensitive data exposure
+- Security misconfigurations
+
+## Environment
+
+- OWASP Juice Shop
+- PortSwigger Web Security Academy
+- Kali Linux
 
 ## Tools
 
-OWASP Juice Shop is the lab application. Browser developer tools and Burp Suite Community support request and response inspection. Use the OWASP Top 10 to organise the report where the categories apply.
+- Burp Suite Community Edition
+- Browser developer tools
+- Python
+- HTTP clients
 
-## Deliverables and documentation
+## Project documentation
 
-- `scope.md` for the lab environment, application areas and account roles.
-- `control-matrix.md` for expected behaviour and observed results.
-- `report.md` for confirmed issues, sanitised evidence, suggested changes and any retest results.
+The assessment will document application functionality, security boundaries, identified weaknesses and the evidence supporting each finding.
 
-## Status
+Particular attention will be given to the underlying causes of vulnerabilities and the changes required to prevent their recurrence.
 
-Initial scope documented. Application observations and report findings are pending.
+The final report will include vulnerability classifications, technical impact, remediation recommendations and verification of applicable fixes.
+
+## References
+
+- [OWASP Top 10](https://owasp.org/www-project-top-ten/)
+- [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
+- [PortSwigger Web Security Academy](https://portswigger.net/web-security)

@@ -1,19 +1,36 @@
-# Identity and access management
+# Identity and Access Management
 
-## Objective and scope
+This project examines how organisations manage identities, control access to resources and maintain consistent security policies across cloud and on-premises environments.
 
-Build a lab for a fictional organisation and check whether access follows a person's role as they join, move teams or leave. The scope covers user and group access, one application, multifactor authentication, privileged roles and access reviews. Use synthetic accounts and record which controls the chosen licence supports.
+The environment represents a financial services organisation with separate Finance, Human Resources, IT and Management departments. Each department has different access requirements, responsibilities and administrative privileges.
 
-## Tools
+I am using Microsoft Entra ID and Windows Server Active Directory to model these requirements and evaluate the effectiveness of the resulting identity controls.
 
-Microsoft Entra ID is the primary platform. An isolated Windows Server Active Directory or Keycloak lab can cover directory and role-management work where appropriate.
+## Scope
 
-## Deliverables and documentation
+- User and group management
+- Role-based access control
+- Authentication and multifactor authentication
+- Conditional Access
+- Application identities and permissions
+- Least privilege and separation of duties
+- Privileged identity management
+- Employee onboarding, role changes and offboarding
+- Access reviews and identity governance
+- Authentication and access auditing
 
-- `architecture.md` for the environment, identity boundaries and supported controls.
-- `access-matrix.md` for the roles, resources and expected permissions.
-- `verification.md` for observed access decisions, account lifecycle checks and sanitised audit evidence.
+## Environment
 
-## Status
+- Microsoft Entra ID
+- Windows Server Active Directory
+- Windows client systems
+- Microsoft Entra admin centre
+- PowerShell
 
-Initial scope documented. Lab configuration and access verification are pending.
+## Project documentation
+
+The project will document the identity architecture, organisational access requirements, permission assignments, authentication policies and identity lifecycle processes.
+
+The access control matrix will provide a reference for evaluating whether users can access the resources required for their roles without receiving unnecessary privileges.
+
+Configuration evidence, access validation results and recommendations will accompany the final report.
