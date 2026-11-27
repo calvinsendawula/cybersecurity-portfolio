@@ -1,0 +1,31 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.*
+secrets.*
+.ssh/
+
+# Lab state and raw evidence
+*.pcap
+*.pcapng
+*.evtx
+*.vhd
+*.vhdx
+*.vmdk
+*.qcow2
+*.ova
+*.log
+**/evidence/raw/
+private/
+scratch/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

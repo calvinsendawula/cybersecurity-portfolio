@@ -1,1 +1,11 @@
-# cybersecurity-portfolio
+# Cybersecurity portfolio
+
+I’m documenting practical work in identity and access management, network and web application security, Active Directory and AI security. Each project will describe its scope, the configurations or tests I carried out, the evidence I collected and any changes I recommend.
+
+My background is in software and AI engineering. I’ve built application access controls and confidential document-processing workflows and investigated failures in deployed systems. I’m extending that work into enterprise security.
+
+I assess systems I own or have explicit permission to test. Published reports use sanitised lab data.
+
+## Projects
+
+Project documentation will be added as practical work begins.
