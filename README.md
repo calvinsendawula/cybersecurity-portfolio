@@ -8,4 +8,8 @@ I assess systems I own or have explicit permission to test. Published reports us
 
 ## Projects
 
-Project documentation will be added as practical work begins.
+- [Identity and access management](./01-identity-and-access-management/) examines how access changes as people join, move roles or leave.
+- [Network penetration testing](./02-network-penetration-testing/) documents an isolated network's exposed services, risks and remediation.
+- [Web application security](./03-web-application-security/) reviews authentication, sessions and access controls in a lab application.
+- [Active Directory security](./04-active-directory-security/) reviews permissions and policy in a synthetic Windows domain.
+- [AI security](./05-ai-security/) examines data access controls in a retrieval application and checks AI-assisted log summaries against source events.
